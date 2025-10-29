@@ -63,7 +63,7 @@ export default function BooksPage() {
 
   return (
     <div className="flex min-h-screen flex-col">
-      <Header activePage="books" showNavigation={true} />
+      <Header activePage="books" showNavigation={false} />
       
       <main className="flex-1 pb-20 md:pb-0">
         <div className="mx-auto w-full px-4 py-4 md:max-w-7xl md:p-8">
